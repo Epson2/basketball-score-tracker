@@ -4,7 +4,7 @@ A computer-vision experiment that detects and tracks basketball players and the 
 
 ## Example
 
-![Basketball shot tracking example](assets/shot-tracking-example.gif)
+![IMG 6482 3 basketball shot tracking example](assets/img-6482-3-example.gif)
 
 ## Features
 
