@@ -2,6 +2,10 @@
 
 A computer-vision experiment that detects and tracks basketball players and the ball in 1-on-1 footage, identifies shot attempts, and maintains player scores.
 
+## Example
+
+![Basketball shot tracking example](assets/shot-tracking-example.gif)
+
 ## Features
 
 - YOLO-based person and ball detection
