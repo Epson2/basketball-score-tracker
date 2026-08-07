@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+get-pip.py
+
+# Local data and generated output
+videos/
+output/
+
+# Downloaded model weights
+*.pt
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/

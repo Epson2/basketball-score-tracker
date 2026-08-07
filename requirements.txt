@@ -1,0 +1,6 @@
+numpy
+opencv-contrib-python
+supervision
+torch
+trackers
+ultralytics
